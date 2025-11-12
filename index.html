@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>My Site</title>
+</head>
+
+<body>
+    Hello
+
+    <a href="another">Go to another page</a>
+
+    <script>
+        const source = new EventSource("/sse");
+        source.onmessage = function (event) {
+            console.log("New message:", event.data);
+        };
+    </script>
+</body>
+
+</html>
